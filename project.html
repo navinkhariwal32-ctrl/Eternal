@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rural Lab Control</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Rural Lab Control</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#donate">Donate</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Technology for Every Rural School</h1>
+    <p>Help rural students access computers and digital education.</p>
+    <a href="#donate" class="btn">Donate Now</a>
+</section>
+
+<section id="about" class="about">
+    <h2>About Our Project</h2>
+    <p>
+        Our mission is to provide computers and computer components
+        to needy rural schools and improve digital education.
+        We believe every student deserves access to technology.
+    </p>
+</section>
+
+<section class="services">
+    <h2>What We Provide</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Computers</h3>
+            <p>Provide computers to rural schools.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Parts</h3>
+            <p>Provide keyboards, monitors, RAM and other components.</p>
+        </div>
+
+        <div class="card">
+            <h3>Digital Education</h3>
+            <p>Support students in learning digital skills.</p>
+        </div>
+    </div>
+</section>
+
+<section id="donate" class="donate">
+    <h2>Support Our Mission</h2>
+    <p>Your contribution can help rural students learn technology.</p>
+
+    <form id="donationForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <select id="item" required>
+            <option value="">Select Donation Item</option>
+            <option>Computer</option>
+            <option>Monitor</option>
+            <option>Keyboard</option>
+            <option>Mouse</option>
+            <option>Other Components</option>
+        </select>
+
+        <textarea id="message" placeholder="Your Message"></textarea>
+
+        <button type="submit">Submit Donation Interest</button>
+    </form>
+
+    <p id="response"></p>
+</section>
+
+<footer id="contact">
+    <h3>Rural Lab Control</h3>
+    <p>Bringing digital education to rural communities.</p>
+    <p>© 2026 Rural Lab Control. All rights reserved.</p>
+</footer>
+
+<script src="project.js"></script>
+</body>
+</html>
